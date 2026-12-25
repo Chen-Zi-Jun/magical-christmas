@@ -39,7 +39,7 @@ This project is built using modern web technologies:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Chen-Zi-Jun/magical-christmas-ar.git
+   git clone https://github.com/Chen-Zi-Jun/magical-christmas.git
    cd magical-christmas-ar
    ```
 
